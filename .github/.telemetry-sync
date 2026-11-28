@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=100
-ts=1795889206
-scope=watchdog
+seq=101
+ts=1795889215
+scope=failover
