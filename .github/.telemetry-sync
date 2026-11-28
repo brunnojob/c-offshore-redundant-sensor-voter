@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=2
-ts=1795888622
-scope=tmr-logic
+seq=3
+ts=1795888630
+scope=watchdog
