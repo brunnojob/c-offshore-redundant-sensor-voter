@@ -1,4 +1,4 @@
 date=2026-12-05
-seq=402
-ts=1796445464
-scope=voting
+seq=403
+ts=1796445466
+scope=failover
