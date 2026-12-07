@@ -1,4 +1,4 @@
 date=2026-12-07
-seq=168
-ts=1796619880
-scope=failover
+seq=169
+ts=1796619885
+scope=tmr-logic
